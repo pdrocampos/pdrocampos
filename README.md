@@ -8,7 +8,7 @@
 <!-- ============ BLOCO TERMINAL (o "herói" do perfil) ============ -->
 ```bash
 pedro@pdrocampos:~$ whoami
-> Pedro Henrique Campos · Machine Learning Engineer (Junior) · 3x Google Cloud Certified
+> Pedro Henrique Campos · Machine Learning Engineer · 4x Google Cloud Certified
 
 pedro@pdrocampos:~$ cat sobre.md
 > ML clássico à IA generativa — do dado bruto ao modelo em produção no GCP.
